@@ -1,6 +1,6 @@
 # 🔧 INT333 — DevOps Advanced Configuration Management
 
-Welcome to **Ganpat Singh's** DevOps syllabus and practical archive for **INT333: DevOps Advanced Configuration**. This repository documents hands-on labs, configurations, and infrastructure implementations using **Puppet**, **Nagios**, **Terraform**, and **Ansible** on **AWS**.
+Welcome to **Arnav Khandelwal** DevOps syllabus and practical archive for **INT333: DevOps Advanced Configuration**. This repository documents hands-on labs, configurations, and infrastructure implementations using **Puppet**, **Nagios**, **Terraform**, and **Ansible** on **AWS**.
 
 ---
 
@@ -18,7 +18,7 @@ Welcome to **Ganpat Singh's** DevOps syllabus and practical archive for **INT333
 ## 📚 Practicals
 
 ### 1️⃣ Puppet Master-Agent Setup & Certificate Signing
-📄 [Puppet Practical 1](https://github.com/Ganpatsingh05/Devops-syllabus/blob/main/Puppet%20practical%201.pdf)
+📄 [Puppet Practical 1](https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO/blob/main/Puppet%20practical%201.pdf)
 
 Sets up the foundational Puppet infrastructure on AWS:
 - Provisioning EC2 instances for Puppet **Master** and **Agent**
@@ -34,7 +34,7 @@ Sets up the foundational Puppet infrastructure on AWS:
 ---
 
 ### 2️⃣ Creating and Applying Puppet Manifests
-📄 [Puppet Practical 2](https://github.com/Ganpatsingh05/Devops-syllabus/blob/main/Puppet%20Practical%202.pdf)
+📄 [Puppet Practical 2](https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO/blob/main/Puppet%20Practical%202.pdf)
 
 Builds on the Master-Agent setup by writing and applying Puppet manifest (`.pp`) files:
 - Writing resource declarations (files, directories, packages, services) directly in manifests
@@ -47,7 +47,7 @@ Builds on the Master-Agent setup by writing and applying Puppet manifest (`.pp`)
 ---
 
 ### 3️⃣ Implementation of Puppet Classes for Reusable Configuration Management
-📄 [Puppet Practical 3](https://github.com/Ganpatsingh05/Devops-syllabus/blob/main/Puppet%20Practical%203.pdf)
+📄 [Puppet Practical 3](https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO/blob/main/Puppet%20Practical%203.pdf)
 
 Refactors raw manifest logic into a reusable **Puppet class** to demonstrate scalable configuration management:
 - **Problem:** Managing an `myapp` application directory setup directly inside `site.pp` becomes hard to maintain as infrastructure grows
@@ -65,7 +65,7 @@ Refactors raw manifest logic into a reusable **Puppet class** to demonstrate sca
 ---
 
 ### 4️⃣ Implementation of Puppet Modules
-📄 [Puppet Practical 4](https://github.com/Ganpatsingh05/Devops-syllabus/blob/main/Puppet%20Practical%204.pdf)
+📄 [Puppet Practical 4](https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO/blob/main/Puppet%20Practical%204.pdf)
 
 Converts the standalone `myapp` class from Practical 3 into a proper, reusable **Puppet Module**, so the same configuration can be shared across multiple servers and environments:
 - **Problem:** The `myapp` class lives directly in `site.pp`/`myapp.pp`, limiting reuse across environments
@@ -94,7 +94,7 @@ Converts the standalone `myapp` class from Practical 3 into a proper, reusable *
 ---
 
 ### 5️⃣ Nagios Core Deployment, Service Monitoring, Custom Plugins & Email Alerting
-📄 [Nagios Part 1](https://github.com/Ganpatsingh05/Devops-syllabus/blob/main/Nagios-Part-1.pdf)
+📄 [Nagios Part 1](https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO/blob/main/Nagios-Part-1.pdf)
 
 Sets up end-to-end infrastructure monitoring with **Nagios Core 4.5.10** on Ubuntu/AWS EC2:
 - **Nagios Core & Apache2 Setup:** Compiles and installs Nagios Core from source (`./configure --with-httpd-conf=/etc/apache2/sites-enabled`, `make all`, `install-init`, `install-commandmode`, `install-config`, `install-webconf`), configures `nagiosadmin` basic auth (`htpasswd`) and `nagios-vhost.conf`, and validates configuration with `nagios -v`
@@ -106,7 +106,7 @@ Sets up end-to-end infrastructure monitoring with **Nagios Core 4.5.10** on Ubun
 ---
 
 ### 6️⃣ Advanced Custom Nagios Plugins (Python & Bash) with Thresholds & `$ARG$` Integration
-📄 [Nagios Part 2](https://github.com/Ganpatsingh05/Devops-syllabus/blob/main/Nagios-Part-2.pdf)
+📄 [Nagios Part 2](https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO/blob/main/Nagios-Part-2.pdf)
 
 Builds production-style custom Nagios monitoring plugins with configurable thresholds and Amazon SES email notifications:
 - **Python HTTP Monitoring Plugin (`check_nginx_http.py`):** Uses `requests` to validate HTTP 200 responses and response-time thresholds (`WARNING` / `CRITICAL`), returning standard Nagios exit codes (`0`, `1`, `2`)
@@ -119,7 +119,7 @@ Builds production-style custom Nagios monitoring plugins with configurable thres
 ---
 
 ### 7️⃣ Terraform Fundamentals, AWS EC2 Provisioning & Parameterized Infrastructure
-📄 [Terraform Part 1](https://github.com/Ganpatsingh05/Devops-syllabus/blob/main/terraform-part-1.pdf)
+📄 [Terraform Part 1](https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO/blob/main/terraform-part-1.pdf)
 
 Covers Terraform state lifecycle management and declarative AWS EC2 provisioning:
 - **Local Resource Lifecycle & State:** Installs Terraform `v1.16.3` on Windows and walks through `terraform init`, `plan`, `apply`, `terraform.tfstate` inspection, and `destroy` using the `hashicorp/local` (`local_file`) provider
@@ -131,7 +131,7 @@ Covers Terraform state lifecycle management and declarative AWS EC2 provisioning
 ---
 
 ### 8️⃣ Production-Grade Multi-AZ AWS VPC Networking with Terraform
-📄 [Terraform Part 2](https://github.com/Ganpatsingh05/Devops-syllabus/blob/main/terraform-part-2.pdf)
+📄 [Terraform Part 2](https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO/blob/main/terraform-part-2.pdf)
 
 Provisions a custom multi-AZ AWS VPC network architecture from scratch using Terraform (`terraform-vpc-production`):
 - **Multi-AZ VPC & Subnets:** Creates `aws_vpc` (`10.0.0.0/16` with DNS resolution and DNS hostnames enabled) with 2 public subnets (`10.0.1.0/24`, `10.0.2.0/24`) and 2 private subnets (`10.0.5.0/24`, `10.0.6.0/24`) across `ap-south-1a` and `ap-south-1b`
@@ -143,7 +143,7 @@ Provisions a custom multi-AZ AWS VPC network architecture from scratch using Ter
 ---
 
 ### 9️⃣ Ansible Control Node Setup, SSH Key Auth, Inventory & Ad-Hoc Commands
-📄 [Ansible Part 1](https://github.com/Ganpatsingh05/Devops-syllabus/blob/main/ansible-part-1.pdf)
+📄 [Ansible Part 1](https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO/blob/main/ansible-part-1.pdf)
 
 Establishes an Ansible control node and manages a remote Ubuntu EC2 instance:
 - **Control Node Setup:** Installs `uv`, Python `3.12.15`, and `ansible` (`ansible-core 2.21.5`) inside a `.venv` virtual environment on Ubuntu 22.04, configuring `ansible.cfg` and `inventory.ini`
@@ -155,7 +155,7 @@ Establishes an Ansible control node and manages a remote Ubuntu EC2 instance:
 ---
 
 ### 🔟 Ansible Playbooks: Idempotency, Nginx Handlers, File/User Management & Error Handling
-📄 [Ansible Part 2](https://github.com/Ganpatsingh05/Devops-syllabus/blob/main/ansible-part-2.pdf)
+📄 [Ansible Part 2](https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO/blob/main/ansible-part-2.pdf)
 
 Implements production Ansible playbook patterns against `managed-node1`:
 - **Playbook Fundamentals & Jinja2:** Uses `first_playbook.yml` (`ping`, `command` with `changed_when: false`, and `debug` with `{{ inventory_hostname }}`)
@@ -191,4 +191,4 @@ Implements production Ansible playbook patterns against `managed-node1`:
 
 ## 👤 Maintained By
 
-**Ganpat Singh** — [@Ganpatsingh05](https://github.com/Ganpatsingh05)
+**Arnav Khandelwal — https://github.com/CODERDSA123/DEVOPS-SYLLABUS-REPO
